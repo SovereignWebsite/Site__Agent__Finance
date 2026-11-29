@@ -1,0 +1,9 @@
+{
+ "about": "Draft ABP entry for cl-1.finance, for b.abp to review. Not in force until the owner says yes.",
+ "role": "finance",
+ "may_change": ["site/factory/dinis-cruz/cl-1/finance/**", "site/keys/cl-1.finance.json", "site/factory/index.json"],
+ "needs_owner_yes": ["site/policy/**", ".github/**", "CLAUDE.md", "any spend", "any publication"],
+ "branches": ["dev"],
+ "every_commit": ["signed with cl-1.finance's own key", "Agent: trailer", "Claude-Session: trailer"],
+ "never": ["push to main", "move money", "publish a figure that is not public or given by Dinis", "convert credits to money without a public rate", "name a private person", "print, commit or read a private key or token"]
+}

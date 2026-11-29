@@ -1,5 +1,21 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "github.com/SovereignWebsite/Site__Agent__Finance",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "agents": [
+        {
+          "name": "cl-1.finance@SovereignWebsite.dinis",
+          "account": "cl-1",
+          "path": "dinis-cruz/cl-1/finance/agent.json"
+        },
+        {
+          "name": "accountant.c (placeholder)",
+          "account": "account-c",
+          "path": "dinis-cruz/account-c/finance/agent.json"
+        }
+      ]
+    }
+  ]
 }

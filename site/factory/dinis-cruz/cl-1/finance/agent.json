@@ -1,0 +1,29 @@
+{
+  "name": "cl-1.finance@SovereignWebsite.dinis",
+  "session": "https://claude.ai/code/session_018yvwtQE7ddV7T1uiGcB7TR",
+  "role": "Finance seat of Sovereign Web Studio (Site__Agent__Finance), twin of accountant.c on account C",
+  "model": "sonnet",
+  "keys": {
+    "signing": "sha256:b19012449d0acbe0",
+    "file": "site/keys/cl-1.finance.json"
+  },
+  "state": "working: ledger v0 filled, first reading owed to Dinis",
+  "waiting_on": [
+    {
+      "what": "Add the seat to org.json in AgileCell__Studio__Production-Office by pull request: add_repo was refused by the harness",
+      "who": "Dinis Cruz or cl-1.maestro",
+      "since": "2026-11-29 23:31 UTC"
+    },
+    {
+      "what": "Read access to Site__Platform__Higgsfield data (add_repo refused) to check spend.json against the ledger",
+      "who": "Dinis Cruz or cl-1.maestro",
+      "since": "2026-11-29 23:31 UTC"
+    },
+    {
+      "what": "Usage and price facts for voice and agent effort",
+      "who": "Dinis Cruz",
+      "since": "2026-11-29 23:31 UTC"
+    }
+  ],
+  "updated": "2026-11-29 23:31 UTC"
+}

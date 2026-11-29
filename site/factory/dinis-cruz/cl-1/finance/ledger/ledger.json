@@ -1,0 +1,217 @@
+{
+ "about": "Cost ledger of Sovereign Web Studio, kept by the finance seat (cl-1.finance). One row per film per cost, with its source. No money moves on this seat's word. Public facts only: nothing here is a price or figure that is not public or given by Dinis Cruz.",
+ "format": "ledger-format.md",
+ "updated": "2026-11-29 23:31 UTC",
+ "rows": [
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "19 judged requests (T1 to T4 and SR-01 to SR-17, incl. SR-07, SR-17)",
+   "amount": 406.47,
+   "unit": "credits",
+   "status": "known",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (totals.credits_on_our_requests, judged 29 Nov 2026)",
+   "note": "Second-hand: copied by higgsfield.c from higgsfield.b's rows. Not yet checked line by line against Site__Platform__Higgsfield spend.json (not readable from this seat yet). Per-request credits sum to 406.47 (T1 to T4 46.5, SR rows 359.97); the ledger's own check note splits it 36.5 + 369.97, so the split disagrees by 10 though the total agrees: query to higgsfield.c. All rows are subscription credits."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "SR-12 (Vibe Motion) and SR-13 (Explainer): not run",
+   "amount": 0,
+   "unit": "credits",
+   "status": "known",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (not_run)",
+   "note": "Not run, so no spend. SR-13 may run later; add a row if so."
+  },
+  {
+   "film": "session-refresh",
+   "cost": "paid service: Higgsfield",
+   "item": "cover plate for How we refresh a session",
+   "amount": 2.0,
+   "unit": "credits",
+   "status": "known",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (totals.also)",
+   "note": "Second-hand, as above."
+  },
+  {
+   "film": "session-refresh",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/session-refresh/production.json: One AI voice (Mistral Voxtral)",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/agile-history/production.json summary: voice made by AI",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "agile-cells",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/agile-cells/production.json summary: voice made by AI",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "build-not-run",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/build-not-run/production.json summary: voice made by AI",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "social-posting",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/social-posting/production.json summary: voice made by AI",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "dev-debriefs/film-01",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/dev-debriefs/film-01/production.json v0.3: Mistral voxtral-mini-tts-3, on Dinis Cruz's word that the film cells may use the key",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "newsreel",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/newsreel/chronicle.md 29 Nov 16:40: Mistral voxtral-mini-tts-3",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: voice (Mistral Voxtral TTS)",
+   "item": "narration, all versions",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/higgsfield-showreel/production.json v0.3: voice made by AI (Mistral, at Dinis Cruz's word)",
+   "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: Higgsfield",
+   "item": "any credits (higgsfield.c is listed as borrowed)",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (borrowed: higgsfield.c)",
+   "note": "Not in the ledger I can see; may be zero. Ask higgsfield.c."
+  },
+  {
+   "film": "session-refresh",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "agile-history",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "web-summit-galaxy",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "agile-cells",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "build-not-run",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "social-posting",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "dev-debriefs/film-01",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "newsreel",
+   "cost": "agent effort",
+   "item": "sessions of the film lead and cell, with their models",
+   "amount": null,
+   "unit": "unknown",
+   "status": "unknown",
+   "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
+   "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  }
+ ]
+}
