@@ -9,9 +9,9 @@
    "item": "19 judged requests (T1 to T4 and SR-01 to SR-17, incl. SR-07, SR-17)",
    "amount": 406.47,
    "unit": "credits",
-   "status": "known",
+   "status": "estimated",
    "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (totals.credits_on_our_requests, judged 29 Nov 2026)",
-   "note": "Second-hand: copied by higgsfield.c from higgsfield.b's rows. Not yet checked line by line against Site__Platform__Higgsfield spend.json (not readable from this seat yet). Per-request credits sum to 406.47 (T1 to T4 46.5, SR rows 359.97); the ledger's own check note splits it 36.5 + 369.97, so the split disagrees by 10 though the total agrees: query to higgsfield.c. All rows are subscription credits."
+   "note": "Estimated, source pending: copied second-hand from higgsfield.c ledger; to be confirmed from higgsfield.b spend figures (cl-1.maestro, 29 Nov). Second-hand: copied by higgsfield.c from higgsfield.b's rows. Not yet checked line by line against Site__Platform__Higgsfield spend.json (not readable from this seat yet). Per-request credits sum to 406.47 (T1 to T4 46.5, SR rows 359.97); the ledger's own check note splits it 36.5 + 369.97, so the split disagrees by 10 though the total agrees: query to higgsfield.c. All rows are subscription credits."
   },
   {
    "film": "higgsfield-showreel",
@@ -29,9 +29,9 @@
    "item": "cover plate for How we refresh a session",
    "amount": 2.0,
    "unit": "credits",
-   "status": "known",
+   "status": "estimated",
    "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (totals.also)",
-   "note": "Second-hand, as above."
+   "note": "Estimated, source pending: copied second-hand from higgsfield.c ledger; to be confirmed from higgsfield.b spend figures (cl-1.maestro, 29 Nov). Second-hand, as above."
   },
   {
    "film": "session-refresh",
