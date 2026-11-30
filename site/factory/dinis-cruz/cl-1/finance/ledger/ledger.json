@@ -1,38 +1,8 @@
 {
  "about": "Cost ledger of Sovereign Web Studio, kept by the finance seat (cl-1.finance). One row per film per cost, with its source. No money moves on this seat's word. Public facts only: nothing here is a price or figure that is not public or given by Dinis Cruz.",
  "format": "ledger-format.md",
- "updated": "2026-11-29 23:31 UTC",
+ "updated": "2026-11-30 01:28 UTC",
  "rows": [
-  {
-   "film": "higgsfield-showreel",
-   "cost": "paid service: Higgsfield",
-   "item": "19 judged requests (T1 to T4 and SR-01 to SR-17, incl. SR-07, SR-17)",
-   "amount": 406.47,
-   "unit": "credits",
-   "status": "estimated",
-   "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (totals.credits_on_our_requests, judged 29 Nov 2026)",
-   "note": "Estimated, source pending: copied second-hand from higgsfield.c ledger; to be confirmed from higgsfield.b spend figures (cl-1.maestro, 29 Nov). Second-hand: copied by higgsfield.c from higgsfield.b's rows. Not yet checked line by line against Site__Platform__Higgsfield spend.json (not readable from this seat yet). Per-request credits sum to 406.47 (T1 to T4 46.5, SR rows 359.97); the ledger's own check note splits it 36.5 + 369.97, so the split disagrees by 10 though the total agrees: query to higgsfield.c. All rows are subscription credits."
-  },
-  {
-   "film": "higgsfield-showreel",
-   "cost": "paid service: Higgsfield",
-   "item": "SR-12 (Vibe Motion) and SR-13 (Explainer): not run",
-   "amount": 0,
-   "unit": "credits",
-   "status": "known",
-   "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (not_run)",
-   "note": "Not run, so no spend. SR-13 may run later; add a row if so."
-  },
-  {
-   "film": "session-refresh",
-   "cost": "paid service: Higgsfield",
-   "item": "cover plate for How we refresh a session",
-   "amount": 2.0,
-   "unit": "credits",
-   "status": "estimated",
-   "source": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/ledger.json (totals.also)",
-   "note": "Estimated, source pending: copied second-hand from higgsfield.c ledger; to be confirmed from higgsfield.b spend figures (cl-1.maestro, 29 Nov). Second-hand, as above."
-  },
   {
    "film": "session-refresh",
    "cost": "paid service: voice (Mistral Voxtral TTS)",
@@ -112,16 +82,6 @@
    "status": "unknown",
    "source": "Site__Agent__Studio site/productions/higgsfield-showreel/production.json v0.3: voice made by AI (Mistral, at Dinis Cruz's word)",
    "note": "Voice is used; no usage or price is recorded anywhere I can read. Need the Mistral usage figures or the plan from Dinis."
-  },
-  {
-   "film": "agile-history",
-   "cost": "paid service: Higgsfield",
-   "item": "any credits (higgsfield.c is listed as borrowed)",
-   "amount": null,
-   "unit": "unknown",
-   "status": "unknown",
-   "source": "Site__Agent__Studio site/productions/pipeline.json (borrowed: higgsfield.c)",
-   "note": "Not in the ledger I can see; may be zero. Ask higgsfield.c."
   },
   {
    "film": "session-refresh",
@@ -212,6 +172,217 @@
    "status": "unknown",
    "source": "Site__Agent__Studio site/productions/pipeline.json (lead and cell named); session-refresh has a measured session in its case study",
    "note": "Sessions and models are named, but no token or usage figure is readable from here. Need per-account usage from Dinis, or the session list per film. Session-refresh's case study carries one measured session: to read and cite, not yet done."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-01",
+   "amount": 0.36,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-02",
+   "amount": 2,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-03",
+   "amount": 2,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-04",
+   "amount": 10,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-05",
+   "amount": 80,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-06",
+   "amount": 14,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-08",
+   "amount": 18,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-09",
+   "amount": 44.66,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-10",
+   "amount": 2.25,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-11",
+   "amount": 9,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-14",
+   "amount": 4.5,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-15",
+   "amount": 1.5,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-16",
+   "amount": 2,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-17",
+   "amount": 80,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "request SR-07",
+   "amount": 89.7,
+   "unit": "credits",
+   "status": "estimated",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, worked out by higgsfield.b from the balance, not a Higgsfield quote, spent 29 Nov 2026."
+  },
+  {
+   "film": "higgsfield-showreel",
+   "cost": "paid service: Higgsfield",
+   "item": "requests SR-12 and SR-13",
+   "amount": 0,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "No spend yet (not run)."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: Higgsfield",
+   "item": "trial test T1 (The story of Agile)",
+   "amount": 12,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: Higgsfield",
+   "item": "trial test T2 (The story of Agile)",
+   "amount": 12,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: Higgsfield",
+   "item": "trial test T3 (The story of Agile)",
+   "amount": 14.5,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: Higgsfield",
+   "item": "trial test T4 (The story of Agile)",
+   "amount": 8,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
+  },
+  {
+   "film": "session-refresh",
+   "cost": "paid service: Higgsfield",
+   "item": "cover plate for How we refresh a session",
+   "amount": 2,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
+   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
   }
- ]
+ ],
+ "reconciliation": "Higgsfield total 406.47 credits = 46.5 (trial tests T1 to T4, by request) + 359.97 (showreel SR rows); the 2-credit Session-Refresh cover plate is separate (38.5 in all by batch, 9b42903). By batch the same 406.47 is 36.5 (first trial pass) + 369.97 (queue), because the queue re-ran T1 and T4 (10 credits). Per higgsfield.b both groupings are right; this ledger uses by-request. Balance 1,752.86 of 3,010."
 }
