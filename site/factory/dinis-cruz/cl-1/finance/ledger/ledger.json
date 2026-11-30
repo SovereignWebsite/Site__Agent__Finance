@@ -1,7 +1,7 @@
 {
  "about": "Cost ledger of Sovereign Web Studio, kept by the finance seat (cl-1.finance). One row per film per cost, with its source. No money moves on this seat's word. Public facts only: nothing here is a price or figure that is not public or given by Dinis Cruz.",
  "format": "ledger-format.md",
- "updated": "2026-11-30 01:28 UTC",
+ "updated": "2026-11-30 15:44 UTC",
  "rows": [
   {
    "film": "session-refresh",
@@ -334,46 +334,6 @@
    "note": "No spend yet (not run)."
   },
   {
-   "film": "agile-history",
-   "cost": "paid service: Higgsfield",
-   "item": "trial test T1 (The story of Agile)",
-   "amount": 12,
-   "unit": "credits",
-   "status": "known",
-   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
-   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
-  },
-  {
-   "film": "agile-history",
-   "cost": "paid service: Higgsfield",
-   "item": "trial test T2 (The story of Agile)",
-   "amount": 12,
-   "unit": "credits",
-   "status": "known",
-   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
-   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
-  },
-  {
-   "film": "agile-history",
-   "cost": "paid service: Higgsfield",
-   "item": "trial test T3 (The story of Agile)",
-   "amount": 14.5,
-   "unit": "credits",
-   "status": "known",
-   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
-   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
-  },
-  {
-   "film": "agile-history",
-   "cost": "paid service: Higgsfield",
-   "item": "trial test T4 (The story of Agile)",
-   "amount": 8,
-   "unit": "credits",
-   "status": "known",
-   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
-   "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026. Film mapping: only T2 is named as that film in higgsfield.c's ledger; T1, T3, T4 are higgsfield.b's grouping. 'The story of Agile' assumed to be agile-history: to confirm."
-  },
-  {
    "film": "session-refresh",
    "cost": "paid service: Higgsfield",
    "item": "cover plate for How we refresh a session",
@@ -382,7 +342,97 @@
    "status": "known",
    "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 00:23 UTC (not read by this seat directly)",
    "note": "Subscription credits, quoted by Higgsfield, spent 29 Nov 2026."
+  },
+  {
+   "film": "agile-history",
+   "cost": "paid service: Higgsfield",
+   "item": "trial T2 (12) and T4 first-pass poster (2)",
+   "amount": 14,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Certain per higgsfield.b."
+  },
+  {
+   "film": "web-summit-galaxy",
+   "cost": "paid service: Higgsfield",
+   "item": "trial T4 first-pass poster",
+   "amount": 2,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Certain per higgsfield.b."
+  },
+  {
+   "film": "unassigned (no film yet)",
+   "cost": "paid service: Higgsfield",
+   "item": "trial T1 (12), T3 (14.5), T4 queue re-run (4)",
+   "amount": 30.5,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Not attributed to a film; higgsfield.c's requests.json (Site__Agent__Studio site/productions/higgsfield/) may say what each was for: to check."
+  },
+  {
+   "film": "unassigned (account B site experiments)",
+   "cost": "paid service: Higgsfield",
+   "item": "first evaluation (14 tests)",
+   "amount": 153.64,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Earlier account B experiments, not a film in the pipeline (the newsroom may relate to the newsreel: to confirm)."
+  },
+  {
+   "film": "unassigned (account B site experiments)",
+   "cost": "paid service: Higgsfield",
+   "item": "trial round two",
+   "amount": 194,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Earlier account B experiments, not a film in the pipeline (the newsroom may relate to the newsreel: to confirm)."
+  },
+  {
+   "film": "unassigned (account B site experiments)",
+   "cost": "paid service: Higgsfield",
+   "item": "hero clip",
+   "amount": 35,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Earlier account B experiments, not a film in the pipeline (the newsroom may relate to the newsreel: to confirm)."
+  },
+  {
+   "film": "unassigned (account B site experiments)",
+   "cost": "paid service: Higgsfield",
+   "item": "Showreel 1",
+   "amount": 12.4,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Earlier account B experiments, not a film in the pipeline (the newsroom may relate to the newsreel: to confirm)."
+  },
+  {
+   "film": "unassigned (account B site experiments)",
+   "cost": "paid service: Higgsfield",
+   "item": "synthetic newsroom (22 job quotes 453.48, plus 0.15 tied to no job)",
+   "amount": 453.63,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Earlier account B experiments, not a film in the pipeline (the newsroom may relate to the newsreel: to confirm)."
+  },
+  {
+   "film": "unassigned (account B site experiments)",
+   "cost": "paid service: Higgsfield",
+   "item": "read-only trial",
+   "amount": 0,
+   "unit": "credits",
+   "status": "known",
+   "source": "Site__Platform__Higgsfield site/data/spend.json at 18b4873, as relayed by cl-1.maestro from higgsfield.b via maestro.b, 30 Nov 2026 (not read by this seat directly)",
+   "note": "Subscription credits, quotes or balance-derived, spent 29 Nov 2026. Earlier account B experiments, not a film in the pipeline (the newsroom may relate to the newsreel: to confirm)."
   }
  ],
- "reconciliation": "Higgsfield total 406.47 credits = 46.5 (trial tests T1 to T4, by request) + 359.97 (showreel SR rows); the 2-credit Session-Refresh cover plate is separate (38.5 in all by batch, 9b42903). By batch the same 406.47 is 36.5 (first trial pass) + 369.97 (queue), because the queue re-ran T1 and T4 (10 credits). Per higgsfield.b both groupings are right; this ledger uses by-request. Balance 1,752.86 of 3,010."
+ "reconciliation": "Higgsfield total 406.47 credits = 46.5 (trial tests T1 to T4, by request) + 359.97 (showreel SR rows); the 2-credit Session-Refresh cover plate is separate (38.5 in all by batch, 9b42903). By batch the same 406.47 is 36.5 (first trial pass) + 369.97 (queue), because the queue re-ran T1 and T4 (10 credits). Per higgsfield.b both groupings are right; this ledger uses by-request. Balance 1,752.86 of 3,010. Update 30 Nov: trial tests 46.5 split as agile-history 14, web-summit-galaxy 2, unassigned 30.5. Account B experiments 848.67 (corrected from 850.67). Account B total to date 1,257.14 of 3,010 = 406.47 + 2 + 848.67; balance 1,752.86."
 }
